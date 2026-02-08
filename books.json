@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hp1",
+    "title": "Harry Potter and the Sorcerer’s Stone",
+    "author": "J.K. Rowling",
+    "genre": "Fantasy",
+    "length": "Long",
+    "description": "Harry Potter discovers that he is a wizard and begins his magical journey at Hogwarts School of Witchcraft and Wizardry.",
+    "image": "H.jpg"
+  },
+  {
+    "id": "wimpy1",
+    "title": "Diary of a Wimpy Kid",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "length": "Short",
+    "description": "Greg Heffley shares the funny and awkward moments of his middle school life through cartoons and diary entries.",
+    "image": "DM.png"
+  },
+  {
+    "id": "mock1",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Classics",
+    "length": "Medium",
+    "description": "A powerful novel that explores justice, racism, and morality in a small American town through the eyes of a young girl.",
+    "image": "M.jpg"
+  },
+  {
+    "id": "wimpy2",
+    "title": "Diary of a Wimpy Kid: Rodrick Rules",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "length": "Short",
+    "description": "Greg Heffley struggles with his older brother Rodrick in this humorous sequel full of school drama and sibling rivalry.",
+    "image": "W.jpg"
+  }
+]

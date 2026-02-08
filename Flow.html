@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readify | Flow</title>
+  <link rel="stylesheet" href="Flow.css" />
+  
+</head>
+
+<body>
+  <!-- =========================
+       NAVBAR 
+  ========================== -->
+  <header class="topbar">
+    <!-- Logo -->
+    <a class="brand" href="index.html" aria-label="Go to Home">
+      <img src="logo.png" alt="Readify Logo" class="logo" />
+      <span class="brand-name">READIFY</span>
+    </a>
+
+    <!-- Hamburger (Mobile) -->
+    <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Nav links -->
+    <nav class="nav" id="navMenu">
+      <a class="nav-link" href="index.html">HOME</a>
+      <a class="nav-link" href="Explorer.html">EXPLORER</a>
+      <a class="nav-link" href="Tracker.html">TRACKER</a>
+      <a class="nav-link" href="Recommender.html">RECOMMENDER</a>
+      <a class="nav-link active" href="Flow.html">FLOW</a>
+      <a class="nav-link" href="Feedback.html">FEEDBACK</a>
+    </nav>
+
+    
+   
+
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Dark Mode">
+        <span class="theme-circle">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       MAIN CONTENT (FLOW)
+  ========================== -->
+  <main class="flow">
+    <h1 class="flow-title">Reading Flow</h1>
+    <p class="flow-subtitle">Set a cozy reading atmosphere and track completed books.</p>
+
+    <section class="mood-box">
+      <h2 class="mood-title">Set the mood.</h2>
+
+      <div class="mood-grid">
+        <!-- Rain -->
+        <div class="mood-item">
+          <div class="mood-left">
+            <span class="mood-icon">🌧️</span>
+            <span class="mood-name">Rain</span>
+          </div>
+
+          <button class="toggle-btn" data-sound="rain" aria-pressed="false">
+            <span class="toggle-text">OFF</span>
+          </button>
+        </div>
+
+        <!-- Soft Music -->
+        <div class="mood-item">
+          <div class="mood-left">
+            <span class="mood-icon">🎵</span>
+            <span class="mood-name">Soft Music</span>
+          </div>
+
+          <button class="toggle-btn" data-sound="music" aria-pressed="false">
+            <span class="toggle-text">OFF</span>
+          </button>
+        </div>
+
+        <!-- Fireplace -->
+        <div class="mood-item">
+          <div class="mood-left">
+            <span class="mood-icon">🔥</span>
+            <span class="mood-name">Fireplace</span>
+          </div>
+
+          <button class="toggle-btn" data-sound="fire" aria-pressed="false">
+            <span class="toggle-text">OFF</span>
+          </button>
+        </div>
+
+        <!-- Coffee shop -->
+        <div class="mood-item">
+          <div class="mood-left">
+            <span class="mood-icon">☕</span>
+            <span class="mood-name">Coffee shop</span>
+          </div>
+
+          <button class="toggle-btn" data-sound="coffee" aria-pressed="false">
+            <span class="toggle-text">OFF</span>
+          </button>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <!-- Completed books -->
+    <section class="completed">
+      <div class="completed-head">
+        <h2>Your completed books:</h2>
+        <div class="completed-line"></div>
+      </div>
+
+      <button class="btn-add" id="addBookBtn">Add completed book</button>
+
+      <div class="book-list" id="bookList">
+        <p class="empty-msg" id="emptyMsg">No completed books yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER 
+  ========================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Readify</h3>
+        <p>Your digital reading companion.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Explorer.html">Explorer</a></li>
+          <li><a href="Tracker.html">Tracker</a></li>
+          <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p>Subscribe to get updates</p>
+
+        <form id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="newsletterMsg" class="newsletter-msg"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Readify. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Flow.js"></script>
+</body>
+</html>

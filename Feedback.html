@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Readify | Feedback</title>
+  <link rel="stylesheet" href="Feedback.css" />
+  <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+  <!-- =========================
+       HEADER 
+  ========================== -->
+  <header class="topbar">
+    <!-- Logo -->
+    <a class="brand" href="index.html">
+      <img src="logo.png" class="logo" alt="Readify Logo">
+      <span class="brand-name">READIFY</span>
+    </a>
+
+    <!-- Hamburger (mobile) -->
+    <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Nav -->
+    <nav class="nav" id="navMenu">
+      <a class="nav-link" href="index.html">HOME</a>
+      <a class="nav-link" href="Explorer.html">EXPLORER</a>
+      <a class="nav-link" href="Tracker.html">TRACKER</a>
+      <a class="nav-link" href="Recommender.html">RECOMMENDER</a>
+      <a class="nav-link" href="Flow.html">FLOW</a>
+      <a class="nav-link active" href="Feedback.html">FEEDBACK</a>
+    </nav>
+
+    
+    
+
+      <!-- Dark mode toggle -->
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Dark Mode">
+        <span class="theme-circle">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       FEEDBACK CONTENT
+  ========================== -->
+  <main class="fb">
+    <h1 class="fb-title">Feedback</h1>
+    <p class="fb-subtitle">Tell us what you think about Readify!</p>
+
+    <div class="fb-card">
+      <form id="feedbackForm" class="fb-form">
+        <!-- Name -->
+        <div class="fb-row">
+          <label for="fbName">Name:</label>
+          <input id="fbName" type="text" placeholder="Your name" required />
+        </div>
+
+        <!-- Email -->
+        <div class="fb-row">
+          <label for="fbEmail">Email (optional):</label>
+          <input id="fbEmail" type="email" placeholder="example@gmail.com" />
+        </div>
+
+        <!-- Rating -->
+        <div class="fb-row">
+          <label for="fbRating">Rating:</label>
+          <select id="fbRating" required>
+            <option value="">Select</option>
+            <option value="5">★★★★★ (5)</option>
+            <option value="4">★★★★☆ (4)</option>
+            <option value="3">★★★☆☆ (3)</option>
+            <option value="2">★★☆☆☆ (2)</option>
+            <option value="1">★☆☆☆☆ (1)</option>
+          </select>
+        </div>
+
+        <!-- Message -->
+        <div class="fb-row">
+          <label for="fbMsg">Message:</label>
+          <textarea id="fbMsg" rows="5" placeholder="Write your feedback..." required></textarea>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="fb-btn">Submit Feedback</button>
+
+        <!-- Success message -->
+        <p id="fbStatus" class="fb-status"></p>
+      </form>
+
+      <!-- Show saved feedback  -->
+      <div class="fb-saved">
+        <h3>Recent feedback</h3>
+        <div id="fbList" class="fb-list">
+          <p class="muted">No feedback yet.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- =========================
+       FOOTER 
+  ========================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Readify</h3>
+        <p>Your digital reading companion.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="Explorer.html">Explorer</a>
+        <a href="Tracker.html">Tracker</a>
+        <a href="Feedback.html">Feedback</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>Newsletter</h3>
+        <p>Subscribe to get updates</p>
+
+        <form id="newsletterForm" class="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="newsletterMsg" class="newsletterMsg"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2026 Readify. All rights reserved.</div>
+  </footer>
+
+  <script src="Feedback.js"></script>
+</body>
+</html>

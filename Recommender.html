@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readify | Recommender</title>
+  <link rel="stylesheet" href="Recommender.css" />
+</head>
+
+<body>
+  <!-- =========================
+       HEADER / NAVBAR
+  ========================== -->
+  <header class="topbar">
+    <!-- Logo + Brand -->
+    <a class="brand" href="index.html" aria-label="Go to Home">
+      <img src="logo.png" alt="Readify Logo" class="logo" />
+      <span class="brand-name">READIFY</span>
+    </a>
+
+    <!-- Hamburger (Mobile) -->
+    <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Nav links -->
+    <nav class="nav" id="navMenu">
+      <a class="nav-link" href="index.html">HOME</a>
+      <a class="nav-link" href="Explorer.html">EXPLORER</a>
+      <a class="nav-link" href="Tracker.html">TRACKER</a>
+      <a class="nav-link active" href="Recommender.html">RECOMMENDER</a>
+      <a class="nav-link" href="Flow.html">FLOW</a>
+      <a class="nav-link" href="Feedback.html">FEEDBACK</a>
+    </nav>
+
+    <!-- Right side: search + dark mode -->
+   
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Dark Mode">
+        <span class="theme-circle">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       MAIN CONTENT (LIKE IMAGE)
+  ========================== -->
+  <main class="rec">
+    <h1 class="rec-title">Random Book Recommender</h1>
+    <p class="rec-subtitle">Pick a random book to read!</p>
+
+    <div class="line"></div>
+
+    <!-- Filters row -->
+    <div class="filters">
+      <div class="filter">
+        <label for="genreSelect">Genre:</label>
+        <select id="genreSelect">
+          <option value="All">All</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Fantasy">Fantasy</option>
+          <option value="Sci-Fi">Sci-Fi</option>
+          <option value="Mystery">Mystery</option>
+          <option value="Classics">Classics</option>
+        </select>
+      </div>
+
+      <div class="filter">
+        <label for="lengthSelect">Length:</label>
+        <select id="lengthSelect">
+          <option value="All">All</option>
+          <option value="Short">Short</option>
+          <option value="Medium">Medium</option>
+          <option value="Long">Long</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="btn-row">
+      <button class="btn-main" id="suggestBtn">Suggest a Book</button>
+      <button class="btn-alt" id="pickAgainBtn">Pick again</button>
+    </div>
+
+    <!-- Recommendation Card -->
+    <section class="card" id="recCard" aria-live="polite">
+      <img id="bookImg" class="card-img" src="W.jpg" alt="Book cover" />
+
+      <div class="card-info">
+        <h2 id="bookTitle" class="card-title">Pick a book</h2>
+        <p id="bookAuthor" class="card-author">by Author</p>
+
+        <p id="bookDesc" class="card-desc">
+          Use the dropdowns and click “Suggest a Book”.
+        </p>
+
+        <button class="btn-save" id="saveBtn">Add to Reading list</button>
+        <p class="save-msg" id="saveMsg"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER (SAME STYLE)
+  ========================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Readify</h3>
+        <p>Your digital reading companion.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Explorer.html">Explorer</a></li>
+          <li><a href="Tracker.html">Tracker</a></li>
+          <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p>Subscribe to get updates</p>
+
+        <form id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="newsletterMsg" class="newsletter-msg"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Readify. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Recommender.js"></script>
+</body>
+</html>

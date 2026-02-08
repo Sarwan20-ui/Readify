@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readify | Tracker</title>
+  <link rel="stylesheet" href="Tracker.css" />
+</head>
+
+<body>
+  <!-- =========================
+      NAVBAR 
+  ========================== -->
+  <header class="topbar">
+    <!-- Logo -->
+    <a class="brand" href="index.html" aria-label="Go to Home">
+      <img src="logo.png" alt="Readify Logo" class="logo" />
+      <span class="brand-name">READIFY</span>
+    </a>
+
+    <!-- Hamburger (Mobile) -->
+    <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Nav -->
+    <nav class="nav" id="navMenu">
+      <a class="nav-link" href="index.html">HOME</a>
+      <a class="nav-link" href="Explorer.html">EXPLORER</a>
+      <a class="nav-link active" href="Tracker.html">TRACKER</a>
+      <a class="nav-link" href="Recommender.html">RECOMMENDER</a>
+      <a class="nav-link" href="Flow.html">FLOW</a>
+      <a class="nav-link" href="Feedback.html">FEEDBACK</a>
+    </nav>
+    
+     
+    
+
+    <!-- Dark mode toggle  -->
+    <div class="right-controls" id="rightControls">
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Dark Mode">
+        <span class="theme-circle">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       TRACKER 
+  ========================== -->
+  <main class="tracker">
+    <h1 class="tracker-title">Reading progress tracker</h1>
+
+    <p class="section-label">Enter your Reading details:</p>
+    <div class="line"></div>
+
+    <!-- Input Row -->
+    <div class="inputs-row">
+      <div class="field">
+        <label for="totalPages">Total pages:</label>
+        <input id="totalPages" type="number" min="1" placeholder="e.g. 300" />
+      </div>
+
+      <div class="field">
+        <label for="pagesRead">Pages Read:</label>
+        <input id="pagesRead" type="number" min="0" placeholder="e.g. 120" />
+      </div>
+
+      <div class="field">
+        <label for="speed">Reading Speed(pages per day):</label>
+        <input id="speed" type="number" min="1" placeholder="e.g. 20" />
+      </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="btn-row">
+      <button id="calcBtn" class="btn-main">Calculate Progress</button>
+    </div>
+
+    <p class="section-label">Your reading Progress:</p>
+    <div class="line"></div>
+
+    <!-- Results -->
+    <div class="results">
+      
+      <div class="progress-wrap">
+        <div class="progress-ring" id="progressRing" style="--p:0;">
+          <div class="progress-inner">
+            <div class="percent" id="percentText">0%</div>
+            <div class="completed">Completed</div>
+          </div>
+        </div>
+
+        <div class="finish-box">
+          <p class="finish-title">Estimated Finish</p>
+          <p class="finish-text" id="finishText">Enter values and calculate.</p>
+        </div>
+      </div>
+
+      <div class="save-row">
+        <button id="saveBtn" class="btn-save">Save progress</button>
+      </div>
+
+      <p class="msg" id="msg"></p>
+    </div>
+  </main>
+
+  <!-- =========================
+       FOOTER 
+  ========================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Readify</h3>
+        <p>Your digital reading companion.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Explorer.html">Explorer</a></li>
+          <li><a href="Tracker.html">Tracker</a></li>
+          <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p>Subscribe to get updates</p>
+
+        <form id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="newsletterMsg" class="newsletter-msg"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Readify. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Tracker.js"></script>
+</body>
+</html>

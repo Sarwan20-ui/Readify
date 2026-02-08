@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readify | Explorer</title>
+
+  <!-- Same styling approach as Home -->
+  <link rel="stylesheet" href="Explorer.css" />
+  <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+  <!-- =========================
+       NAVBAR / HEADER (SAME AS HOME)
+  ========================== -->
+  <header class="topbar">
+    <!-- Logo + Brand (click goes to Home) -->
+    <a class="brand" href="index.html" aria-label="Go to Home">
+      <img src="logo.png" alt="Readify Logo" class="logo" />
+      <span class="brand-name">READIFY</span>
+    </a>
+
+    <!-- Hamburger (Mobile) -->
+    <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Nav links -->
+    <nav class="nav" id="navMenu">
+      <a class="nav-link" href="index.html">HOME</a>
+      <a class="nav-link active" href="Explorer.html">EXPLORER</a>
+      <a class="nav-link" href="Tracker.html">TRACKER</a>
+      <a class="nav-link" href="Recommender.html">RECOMMENDER</a>
+      <a class="nav-link" href="Flow.html">FLOW</a>
+      <a class="nav-link" href="Feedback.html">FEEDBACK</a>
+    </nav>
+
+    <!-- Right side controls (Search + Dark mode) -->
+    
+
+      <!-- Dark mode toggle -->
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Dark Mode">
+        <span class="theme-circle">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================
+       PAGE TITLE + FILTERS
+  ========================== -->
+  <main class="page">
+    <h1 class="page-title">Explore Books</h1>
+
+    <div class="filters">
+      <!-- Search by title/author -->
+      <input id="searchBox" class="filter-input" type="text" placeholder="Search by title or author..." />
+
+      <!-- Genre filter -->
+      <select id="genreSelect" class="filter-select">
+        <option value="All">All Genres</option>
+      </select>
+    </div>
+
+    <!-- =========================
+         BOOK LIST (CARDS)
+         
+    ========================== -->
+    <section id="booksContainer" class="books-container">
+      <!-- JS will insert book cards here -->
+    </section>
+  </main>
+
+  <!-- =========================
+       MODAL (hidden by default)
+  ========================== -->
+  <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">✖</button>
+
+      <div class="modal-top">
+        <img id="modalImg" class="modal-img" alt="Book cover" />
+        <div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalAuthor" class="muted"></p>
+          <p id="modalGenre" class="badge"></p>
+        </div>
+      </div>
+
+      <h3>Synopsis</h3>
+      <p id="modalSynopsis" class="modal-text"></p>
+
+      <h3>Sequels / Prequels</h3>
+      <ul id="modalSeries" class="modal-list"></ul>
+
+      <h3>Ratings / Reviews</h3>
+      <table class="review-table">
+        <thead>
+          <tr>
+            <th>Platform</th>
+            <th>Rating</th>
+            <th>Review</th>
+          </tr>
+        </thead>
+        <tbody id="modalReviews"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- =========================
+       FOOTER 
+  ========================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Readify</h3>
+        <p>Your digital reading companion.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Explorer.html">Explorer</a></li>
+          <li><a href="Tracker.html">Tracker</a></li>
+          <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p>Subscribe to get updates</p>
+
+        <form id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="newsletterMsg" class="newsletter-msg"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Readify. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Explorer.js"></script>
+</body>
+</html>

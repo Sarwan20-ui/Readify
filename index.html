@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Readify | Home</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+  <!-- NAVBAR / HEADER -->
+  <header class="topbar">
+    <!-- Logo  -->
+    <a class="brand" href="index.html" aria-label="Go to Home">
+      <img src="logo.png" alt="Readify Logo" class="logo" />
+      <span class="brand-name">READIFY</span>
+    </a>
+
+    <!-- Hamburger -->
+    <button class="hamburger" id="hamburger" aria-label="Open Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Nav links -->
+    <nav class="nav" id="navMenu">
+      
+      <a class="nav-link active" href="index.html">HOME</a>
+      <a class="nav-link" href="Explorer.html">EXPLORER</a>
+      <a class="nav-link" href="Tracker.html">TRACKER</a>
+      <a class="nav-link" href="Recommender.html">RECOMMENDER</a>
+      <a class="nav-link" href="Flow.html">FLOW</a>
+      <a class="nav-link" href="Feedback.html">FEEDBACK</a>
+    </nav>
+
+    <!-- Right side controls (Search + Dark mode) -->
+  
+
+      <!-- Dark mode-->
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Dark Mode">
+        <span class="theme-circle">🌙</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 
+       HERO 
+  -->
+  <main>
+    <section class="hero">
+      <!-- Left quote panel -->
+      <div class="hero-left">
+        <!-- Auto rotating quote -->
+        <p id="quoteText" class="hero-quote">Loading quote...</p>
+
+        <!-- Author of the day -->
+        <div class="author-box">
+          <h3>Author of the Day</h3>
+          <p class="author-name" id="authorName">Loading...</p>
+          <p class="author-desc" id="authorDesc">Loading...</p>
+        </div>
+      </div>
+
+      <!-- Right image panel -->
+      <div class="hero-right">
+        
+        <img src="books.jpg" alt="Reading book" class="hero-img" />
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER 
+  ========================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Readify</h3>
+        <p>Your digital reading companion.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Explorer.html">Explorer</a></li>
+          <li><a href="Tracker.html">Tracker</a></li>
+          <li><a href="Feedback.html">Feedback</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Newsletter</h4>
+        <p>Subscribe to get updates</p>
+
+        <form id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required />
+          <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="newsletterMsg" class="newsletter-msg"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Readify. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="index.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js");
+  }
+</script>
+
+</body>
+</html>
